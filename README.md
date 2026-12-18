@@ -66,8 +66,13 @@ Open to freelance projects, remote opportunities and professional collaborations
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/carlos-villarreal-5819a922b)
 
+## Support my work
+
+If my tools help you, consider supporting their development.
+
+[![Ko-fi](https://img.shields.io/badge/Support_me_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/carlosvillarreal73186)
+
 # Thanks for reading, and may God bless you.
- 
 
 ---
 
